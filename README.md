@@ -1,3 +1,5 @@
+> **No longer maintained.** This repository is no longer maintained. The live site is at https://nexus.brag.charity. Active development now happens in the [foundation monorepo on GitLab](https://gitlab.com/desf-group/foundation).
+
 # brag.charity
 
 [![CI](https://github.com/digitaledsafety/smart-contracts/actions/workflows/main.yml/badge.svg)](https://github.com/digitaledsafety/smart-contracts/actions/workflows/main.yml)
